@@ -1,0 +1,664 @@
+Summary,Issue key,Issue id,Issue Type,Status,Project key,Project name,Project type,Project lead,Project lead id,Project description,Priority,Resolution,Assignee,Assignee Id,Reporter,Reporter Id,Creator,Creator Id,Created,Updated,Last Viewed,Resolved,Due date,Votes,Labels,Labels,Labels,Labels,Labels,Labels,Labels,Labels,Description,Environment,Watchers,Watchers,Watchers Id,Watchers Id,Original estimate,Remaining Estimate,Time Spent,Work Ratio,Σ Original Estimate,Σ Remaining Estimate,Σ Time Spent,Security Level,Attachment,Attachment,Attachment,Attachment,Attachment,Attachment,Attachment,Custom field (Development),Custom field (Goals),Custom field (Issue color),Custom field (Rank),Sprint,Custom field (Start date),Custom field (Story point estimate),Custom field (Team),Comment,Status Category,Status Category Changed
+Write documentation,HM-1,10151,Task,Done,HM,HR Management,software,krsticveljko587,712020:42dc36ae-35ac-4cfa-b534-5233e17078d1,,Medium,Done,jovana.z.batinica,712020:4543cf60-77f5-47f5-ac9e-d371f846b404,krsticveljko587,712020:42dc36ae-35ac-4cfa-b534-5233e17078d1,krsticveljko587,712020:42dc36ae-35ac-4cfa-b534-5233e17078d1,21/Mar/26 4:44 PM,24/Mar/26 8:54 PM,21/Mar/26 4:48 PM,24/Mar/26 8:54 PM,,0,,,,,,,,,,,jovana.z.batinica,krsticveljko587,712020:4543cf60-77f5-47f5-ac9e-d371f846b404,712020:42dc36ae-35ac-4cfa-b534-5233e17078d1,,,,,,,,,24/Mar/26 8:52 PM;ug:34de07b4-c057-4ec8-9444-984c9d88c7f0;HR Manager Dokumentacija.docx;https://krsticveljko587.atlassian.net/rest/api/3/attachment/content/10033,24/Mar/26 8:53 PM;ug:34de07b4-c057-4ec8-9444-984c9d88c7f0;Test Data HR Manager.xlsx;https://krsticveljko587.atlassian.net/rest/api/3/attachment/content/10034,,,,,,,,,0|i0004n:,HM Sprint 1,21/Mar/26 12:00 AM,,,24/Mar/26 8:51 PM;712020:4543cf60-77f5-47f5-ac9e-d371f846b404;Documentation has been created and uploaded accordingly. In addition a test data file for the application has been submitted.,Done,24/Mar/26 8:54 PM
+Write test plan,HM-2,10152,Task,Done,HM,HR Management,software,krsticveljko587,712020:42dc36ae-35ac-4cfa-b534-5233e17078d1,,Medium,Done,Petar Spasojevic,712020:bc06ef18-9e1a-4d9a-98eb-a0f8b3108e61,krsticveljko587,712020:42dc36ae-35ac-4cfa-b534-5233e17078d1,krsticveljko587,712020:42dc36ae-35ac-4cfa-b534-5233e17078d1,21/Mar/26 4:44 PM,31/Mar/26 8:51 PM,05/Apr/26 10:37 AM,31/Mar/26 8:51 PM,,0,,,,,,,,,,,krsticveljko587,Petar Spasojevic,712020:42dc36ae-35ac-4cfa-b534-5233e17078d1,712020:bc06ef18-9e1a-4d9a-98eb-a0f8b3108e61,,,,,,,,,31/Mar/26 8:51 PM;ug:207b9365-32f6-41a4-908b-25a6eb6fcb90;HR Manager - test plan done.docx;https://krsticveljko587.atlassian.net/rest/api/3/attachment/content/10102,31/Mar/26 8:51 PM;ug:207b9365-32f6-41a4-908b-25a6eb6fcb90;HR Manager test plan - podela.docx;https://krsticveljko587.atlassian.net/rest/api/3/attachment/content/10101,,,,,,,,,0|i0004v:,HM Sprint 1,,,,31/Mar/26 8:50 PM;712020:bc06ef18-9e1a-4d9a-98eb-a0f8b3108e61;We have wrote the test plan,Done,31/Mar/26 8:51 PM
+Bug report primer,HM-3,10153,Bug,Issues,HM,HR Management,software,krsticveljko587,712020:42dc36ae-35ac-4cfa-b534-5233e17078d1,,Medium,,krsticveljko587,712020:42dc36ae-35ac-4cfa-b534-5233e17078d1,krsticveljko587,712020:42dc36ae-35ac-4cfa-b534-5233e17078d1,krsticveljko587,712020:42dc36ae-35ac-4cfa-b534-5233e17078d1,21/Mar/26 4:46 PM,12/Apr/26 3:17 PM,21/Mar/26 4:46 PM,,,0,,,,,,,,,"Steps to reproduce
+
+Expected result
+
+Actual result
+
+Description",OS,krsticveljko587,,712020:42dc36ae-35ac-4cfa-b534-5233e17078d1,,,,,,,,,,,,,,,,,,,,0|i00053:,HM Sprint 1,,,,,In Progress,21/Mar/26 4:46 PM
+1.5a-Dodaj Zaposlenog Functional Errors,HM-12,10294,Bug,Issues,HM,HR Management,software,krsticveljko587,712020:42dc36ae-35ac-4cfa-b534-5233e17078d1,,High,,jovana.z.batinica,712020:4543cf60-77f5-47f5-ac9e-d371f846b404,jovana.z.batinica,712020:4543cf60-77f5-47f5-ac9e-d371f846b404,jovana.z.batinica,712020:4543cf60-77f5-47f5-ac9e-d371f846b404,06/Apr/26 9:43 PM,06/Apr/26 10:30 PM,,,,0,HR-107,HR-108,HR-110,HR-111,HR-112,,,,"Steps to reproduce
+
+|Insert into ""Ime"" an existing candidate.|
+|Insert an existing candidate last name into ""Prezime"" textfield.|
+|Select correct department from ""Odeljenje"" dropdown menu|
+|Input ""20"" into Dani Odmora textfield.|
+|Click on ""Kreiraj Zaposlenog"" button.|
+
+Expected result
+
+|An existing candidate is inserted ""Ime"" textfield.|
+|An existing candidate last name is inserted into ""Prezime"" textfield.|
+|Correct department is selected from ""Odeljenje"" dropdown menu|
+|""20"" is inputed into Dani Odmora textfield.|
+|A user is created successfully, ""Kreiraj Zaposlenog"" page is closed automatically and the new employee is listed with all employees on Admin-Dodaj Zaposlenog page.|
+
+Actual result
+
+|Ime and Prezime text field don't exist separatly, instead one dropdown menu is shown on the screen. An existing employee is selected.|
+|Ime and Prezime text field don't exist separatly, instead one dropdown menu is shown on the screen. An existing employee is selected.|
+|Correct department is selected from ""Odeljenje"" dropdown menu|
+|Dani Odmora textfield doesn't exist.|
+|No proper message is being displayed, the window doesn't automatically close and the employee isn’t addef on the list of all existing employees.|
+
+Description
+
+There are multiple erros within this functionallity.
+
+# Ime and Prezime should be separate textfields, not a merged dropdown menu. 
+# Dani Odsustva textfield is completely missing from the application, opposed to documentation. Therefore no test could be completely executed.
+# No proper message (error or positive) is displayed. The window is unchanged, doesn’t close automatically, and the new employee isn’t automatically added on the list of existing employees, which ultimately means no action is performed, and the functionality doesn’t work at all.","|Environment|Device Name DESKTOP-943K3P6
+Processor AMD Ryzen 7 3700U with Radeon Vega Mobile Gfx     2.30 GHz
+Installed RAM 8.00 GB (5.92 GB usable)
+Storage 119 GB SSD SAMSUNG MZNLN128HAHQ-000H1, 932 GB HDD WDC WD10SPZX-60Z10T0
+Graphics Card AMD Radeon(TM) RX Vega 10 Graphics (2 GB)
+Device ID 068DDC6E-ADEA-4342-993A-16F02EE10042
+Product ID 00331-10000-00001-AA407
+System Type 64-bit operating system, x64-based processor
+Pen and touch No pen or touch input is available for this display|
+|OS|Edition Windows 10 Pro
+Version 22H2
+Installed on ‎12/‎8/‎2021
+OS Build 19045.6466|",jovana.z.batinica,,712020:4543cf60-77f5-47f5-ac9e-d371f846b404,,,,,,,,,,,,,,,,,,,,0|i00057:,HM Sprint 1,,,,,In Progress,06/Apr/26 9:55 PM
+Test Case 2,HM-7,10224,Task,To Do,HM,HR Management,software,krsticveljko587,712020:42dc36ae-35ac-4cfa-b534-5233e17078d1,,Medium,,pedjapoledica,712020:06620d28-a2b5-417d-ac84-a02ad13a1b25,Petar Spasojevic,712020:bc06ef18-9e1a-4d9a-98eb-a0f8b3108e61,Petar Spasojevic,712020:bc06ef18-9e1a-4d9a-98eb-a0f8b3108e61,31/Mar/26 8:52 PM,31/Mar/26 8:52 PM,,,,0,,,,,,,,,,,Petar Spasojevic,,712020:bc06ef18-9e1a-4d9a-98eb-a0f8b3108e61,,,,,,,,,,,,,,,,,,,,0|i00067:,HM Sprint 1,,,,,To Do,31/Mar/26 8:52 PM
+Test Cases 72-106,HM-8,10225,Task,DONE_MT,HM,HR Management,software,krsticveljko587,712020:42dc36ae-35ac-4cfa-b534-5233e17078d1,,Medium,,tmilostrifunovic,712020:0ecc4c47-8974-4c2a-b502-a789bef84f23,Petar Spasojevic,712020:bc06ef18-9e1a-4d9a-98eb-a0f8b3108e61,Petar Spasojevic,712020:bc06ef18-9e1a-4d9a-98eb-a0f8b3108e61,31/Mar/26 8:52 PM,12/Apr/26 4:23 PM,,,,0,,,,,,,,,,,Petar Spasojevic,,712020:bc06ef18-9e1a-4d9a-98eb-a0f8b3108e61,,,,,,,,,,12/Apr/26 4:23 PM;ug:0cf80a5e-92d0-43ce-a833-3e38222b3a66;tc 72-106.xlsx;https://krsticveljko587.atlassian.net/rest/api/3/attachment/content/10260,,,,,,,,,,0|i0006f:,HM Sprint 1,,,,,In Progress,31/Mar/26 8:55 PM
+Test Case 4,HM-9,10226,Task,Done,HM,HR Management,software,krsticveljko587,712020:42dc36ae-35ac-4cfa-b534-5233e17078d1,,Medium,Done,jovana.z.batinica,712020:4543cf60-77f5-47f5-ac9e-d371f846b404,jovana.z.batinica,712020:4543cf60-77f5-47f5-ac9e-d371f846b404,Petar Spasojevic,712020:bc06ef18-9e1a-4d9a-98eb-a0f8b3108e61,31/Mar/26 8:52 PM,04/Apr/26 9:48 PM,,04/Apr/26 9:48 PM,,0,,,,,,,,,,,jovana.z.batinica,Petar Spasojevic,712020:4543cf60-77f5-47f5-ac9e-d371f846b404,712020:bc06ef18-9e1a-4d9a-98eb-a0f8b3108e61,,,,,,,,,04/Apr/26 9:46 PM;ug:34de07b4-c057-4ec8-9444-984c9d88c7f0;HR_1.5a_Dodaj_Zaposlenog_Functional_TestSet.xlsx;https://krsticveljko587.atlassian.net/rest/api/3/attachment/content/10141,04/Apr/26 9:46 PM;ug:34de07b4-c057-4ec8-9444-984c9d88c7f0;HR_1.6_Odobri_Odsustvo_NonFunctional_TestSet.xlsx;https://krsticveljko587.atlassian.net/rest/api/3/attachment/content/10137,04/Apr/26 9:46 PM;ug:34de07b4-c057-4ec8-9444-984c9d88c7f0;HR_1.6a_Odobri_Odsustvo_Functional_TestSet.xlsx;https://krsticveljko587.atlassian.net/rest/api/3/attachment/content/10138,04/Apr/26 9:46 PM;ug:34de07b4-c057-4ec8-9444-984c9d88c7f0;HR_1.7_Odobri_Timesheet_NonFunctional_TestSet.xlsx;https://krsticveljko587.atlassian.net/rest/api/3/attachment/content/10135,04/Apr/26 9:46 PM;ug:34de07b4-c057-4ec8-9444-984c9d88c7f0;HR_1.7a_Odobri_Timesheet_Functional_TestSet.xlsx;https://krsticveljko587.atlassian.net/rest/api/3/attachment/content/10139,04/Apr/26 9:46 PM;ug:34de07b4-c057-4ec8-9444-984c9d88c7f0;HR_1.8_Logout_NonFunctional_TestSet.xlsx;https://krsticveljko587.atlassian.net/rest/api/3/attachment/content/10136,04/Apr/26 9:46 PM;ug:34de07b4-c057-4ec8-9444-984c9d88c7f0;HR_1.8a_Logout_Functional_TestSet.xlsx;https://krsticveljko587.atlassian.net/rest/api/3/attachment/content/10140,,,,0|i0006n:,HM Sprint 1,,,,04/Apr/26 9:46 PM;712020:4543cf60-77f5-47f5-ac9e-d371f846b404;Test Cases completed (see attachment),Done,04/Apr/26 9:48 PM
+Create app,HM-10,10259,Task,Done,HM,HR Management,software,krsticveljko587,712020:42dc36ae-35ac-4cfa-b534-5233e17078d1,,Medium,Done,krsticveljko587,712020:42dc36ae-35ac-4cfa-b534-5233e17078d1,krsticveljko587,712020:42dc36ae-35ac-4cfa-b534-5233e17078d1,krsticveljko587,712020:42dc36ae-35ac-4cfa-b534-5233e17078d1,05/Apr/26 10:37 AM,05/Apr/26 10:37 AM,,05/Apr/26 10:37 AM,,0,,,,,,,,,,,krsticveljko587,,712020:42dc36ae-35ac-4cfa-b534-5233e17078d1,,,,,,,,,,,,,,,,,,,,0|i0006v:,HM Sprint 1,,,,,Done,05/Apr/26 10:37 AM
+Test Run Test Case 4,HM-11,10293,Task,Done,HM,HR Management,software,krsticveljko587,712020:42dc36ae-35ac-4cfa-b534-5233e17078d1,,Medium,Done,jovana.z.batinica,712020:4543cf60-77f5-47f5-ac9e-d371f846b404,jovana.z.batinica,712020:4543cf60-77f5-47f5-ac9e-d371f846b404,jovana.z.batinica,712020:4543cf60-77f5-47f5-ac9e-d371f846b404,06/Apr/26 9:40 PM,06/Apr/26 9:41 PM,,06/Apr/26 9:41 PM,,0,,,,,,,,,,,jovana.z.batinica,,712020:4543cf60-77f5-47f5-ac9e-d371f846b404,,,,,,,,,,06/Apr/26 9:40 PM;ug:34de07b4-c057-4ec8-9444-984c9d88c7f0;HR_1.5a_Dodaj_Zaposlenog_Functional_TestSet.xlsx;https://krsticveljko587.atlassian.net/rest/api/3/attachment/content/10174,06/Apr/26 9:41 PM;ug:34de07b4-c057-4ec8-9444-984c9d88c7f0;HR_1.6_Odobri_Odsustvo_NonFunctional_TestSet.xlsx;https://krsticveljko587.atlassian.net/rest/api/3/attachment/content/10179,06/Apr/26 9:40 PM;ug:34de07b4-c057-4ec8-9444-984c9d88c7f0;HR_1.6a_Odobri_Odsustvo_Functional_TestSet.xlsx;https://krsticveljko587.atlassian.net/rest/api/3/attachment/content/10177,06/Apr/26 9:41 PM;ug:34de07b4-c057-4ec8-9444-984c9d88c7f0;HR_1.7_Odobri_Timesheet_NonFunctional_TestSet.xlsx;https://krsticveljko587.atlassian.net/rest/api/3/attachment/content/10178,06/Apr/26 9:41 PM;ug:34de07b4-c057-4ec8-9444-984c9d88c7f0;HR_1.7a_Odobri_Timesheet_Functional_TestSet.xlsx;https://krsticveljko587.atlassian.net/rest/api/3/attachment/content/10176,06/Apr/26 9:40 PM;ug:34de07b4-c057-4ec8-9444-984c9d88c7f0;HR_1.8_Logout_NonFunctional_TestSet.xlsx;https://krsticveljko587.atlassian.net/rest/api/3/attachment/content/10175,06/Apr/26 9:41 PM;ug:34de07b4-c057-4ec8-9444-984c9d88c7f0;HR_1.8a_Logout_Functional_TestSet.xlsx;https://krsticveljko587.atlassian.net/rest/api/3/attachment/content/10180,,,,0|i00073:,HM Sprint 1,,,,06/Apr/26 9:40 PM;712020:4543cf60-77f5-47f5-ac9e-d371f846b404;Test Run of following test cases (linked in attachment),Done,06/Apr/26 9:41 PM
+1.6-Odobri Odsustvo Design and Functional Errors,HM-13,10295,Bug,Issues,HM,HR Management,software,krsticveljko587,712020:42dc36ae-35ac-4cfa-b534-5233e17078d1,,Medium,,jovana.z.batinica,712020:4543cf60-77f5-47f5-ac9e-d371f846b404,jovana.z.batinica,712020:4543cf60-77f5-47f5-ac9e-d371f846b404,jovana.z.batinica,712020:4543cf60-77f5-47f5-ac9e-d371f846b404,06/Apr/26 9:57 PM,06/Apr/26 10:33 PM,,,,0,HR-113,HR-119,HR-120,HR-121,HR-122,HR-123,,,"Steps to reproduce
+
+|Click on “Odobri” button for an absence request for “Jovana Batinica”|
+
+Expected result
+
+|A popup message displaying ""Odsustvo odobreno"" is shown on the screen and is automatically closed after 3 seconds. The Status for ""Jovana Batinica"" is changed into ""Odobreno""|
+
+Actual result
+
+|The employees from the ""Test Data HR Manager"" were not fed to the application, therefore the tests for any test user cannot be executed accordingly. The popup message doesn't appear and is not automatically closed. The employee has to be marked before clicking on the ""Odobri"" or ""Ponisti"" buttons. However the status is updated accordingly.|
+
+Description
+
+There are multiple design and functional issues:
+
+# There are only two buttons Odobri and Odbij at the bottom of the screen, not for every user on the left side as stated in the documentation, which means a user has to be marked before clicking on the Odobri or Odbij options. According to the documentation, each employee should have two buttons on the left side.
+# The users from the file ""Test Data HR Manager"" are not appearing on the screen.
+# The page is named Odsustva instead Admin-Odobri Odsustvo (as stated in the documentation). 
+# The button should be named Ponisti not Odbij.
+# As there are employees from the “Test Data HR Manager” file, testing for specific users is not possible.
+# There is no popup window contrary to the documentation","|Environment|Device Name DESKTOP-943K3P6
+Processor AMD Ryzen 7 3700U with Radeon Vega Mobile Gfx     2.30 GHz
+Installed RAM 8.00 GB (5.92 GB usable)
+Storage 119 GB SSD SAMSUNG MZNLN128HAHQ-000H1, 932 GB HDD WDC WD10SPZX-60Z10T0
+Graphics Card AMD Radeon(TM) RX Vega 10 Graphics (2 GB)
+Device ID 068DDC6E-ADEA-4342-993A-16F02EE10042
+Product ID 00331-10000-00001-AA407
+System Type 64-bit operating system, x64-based processor
+Pen and touch No pen or touch input is available for this display|
+|OS|Edition Windows 10 Pro
+Version 22H2
+Installed on ‎12/‎8/‎2021
+OS Build 19045.6466|",jovana.z.batinica,,712020:4543cf60-77f5-47f5-ac9e-d371f846b404,,,,,,,,,,,,,,,,,,,,0|i0007b:,HM Sprint 1,,,,,In Progress,06/Apr/26 9:57 PM
+1.7-Odobri Timesheet Design and Functional Errors,HM-14,10296,Bug,Issues,HM,HR Management,software,krsticveljko587,712020:42dc36ae-35ac-4cfa-b534-5233e17078d1,,Medium,,jovana.z.batinica,712020:4543cf60-77f5-47f5-ac9e-d371f846b404,jovana.z.batinica,712020:4543cf60-77f5-47f5-ac9e-d371f846b404,jovana.z.batinica,712020:4543cf60-77f5-47f5-ac9e-d371f846b404,06/Apr/26 10:12 PM,06/Apr/26 10:33 PM,,,,0,HR-124,HR-130,HR-131,HR-132,HR-133,HR-134,,,"Steps to reproduce
+
+|Click on “Odobri” button for an timesheet request for “Milos Trifunovic”|
+
+Expected result
+
+|A popup message displaying Timesheet odobren"" is shown on the screen and is automatically closed after 3 seconds. The Status for ""Milos Trifunovic"" is changed into ""Odobreno""|
+
+Actual result
+
+|The employees from the ""Test Data HR Manager"" were not fed to the application, therefore the tests for any test user cannot be executed accordingly. The popup message doesn't appear and is not automatically closed. The employee has to be marked before clicking on the ""Odobri"" or ""Ponisti"" buttons. However the status is updated accordingly.|
+
+Description
+
+There are multiple design and functional issues:
+
+# There are only two buttons Potvrdi Sate and Ponisti at the bottom of the screen, not for every user on the left side as stated in the documentation, which means a user has to be marked before clicking on the Potvrdi Sate or Ponisti options. According to the documentation, each employee should have two buttons on the left side.
+# The users from the file ""Test Data HR Manager"" are not appearing on the screen.
+# The page is named Timesheets instead Admin-Odobri Timesheet (as stated in the documentation).
+# The button should be named Odobri not Potvrdi Sate.
+# As there are employees from the “Test Data HR Manager” file, testing for specific users is not possible.
+# There is no popup window contrary to the documentation","|Environment|Device Name DESKTOP-943K3P6
+Processor AMD Ryzen 7 3700U with Radeon Vega Mobile Gfx     2.30 GHz
+Installed RAM 8.00 GB (5.92 GB usable)
+Storage 119 GB SSD SAMSUNG MZNLN128HAHQ-000H1, 932 GB HDD WDC WD10SPZX-60Z10T0
+Graphics Card AMD Radeon(TM) RX Vega 10 Graphics (2 GB)
+Device ID 068DDC6E-ADEA-4342-993A-16F02EE10042
+Product ID 00331-10000-00001-AA407
+System Type 64-bit operating system, x64-based processor
+Pen and touch No pen or touch input is available for this display|
+|OS|Edition Windows 10 Pro
+Version 22H2
+Installed on ‎12/‎8/‎2021
+OS Build 19045.6466|",jovana.z.batinica,,712020:4543cf60-77f5-47f5-ac9e-d371f846b404,,,,,,,,,,,,,,,,,,,,0|i0007j:,HM Sprint 1,,,,,In Progress,06/Apr/26 10:12 PM
+1.8-Logout window completely missing in the application,HM-15,10297,Bug,Issues,HM,HR Management,software,krsticveljko587,712020:42dc36ae-35ac-4cfa-b534-5233e17078d1,,Medium,,jovana.z.batinica,712020:4543cf60-77f5-47f5-ac9e-d371f846b404,jovana.z.batinica,712020:4543cf60-77f5-47f5-ac9e-d371f846b404,jovana.z.batinica,712020:4543cf60-77f5-47f5-ac9e-d371f846b404,06/Apr/26 10:20 PM,06/Apr/26 10:28 PM,,,,0,HR-135,HR-136,HR-137,HR-138,HR-139,HR-140,HR-141,HR-142,"Steps to reproduce
+
+|Select ""Logout"" option from the menu bar|
+
+Expected result
+
+|A page named Admin- Logout is shown on the screen, displaying following message: „Da li sigurno zelite da se odjavite?“ with two button „Da“ and „Ne“.|
+
+Actual result
+
+|Admin- Logout page doesn't exist at all.|
+
+Description
+
+No action can be performed, as there is no Admin- Logout page. By clicking on the Logout menubar option, the user is automatically logged out and redirected back to Login Page.","|Environment|Device Name DESKTOP-943K3P6
+Processor AMD Ryzen 7 3700U with Radeon Vega Mobile Gfx     2.30 GHz
+Installed RAM 8.00 GB (5.92 GB usable)
+Storage 119 GB SSD SAMSUNG MZNLN128HAHQ-000H1, 932 GB HDD WDC WD10SPZX-60Z10T0
+Graphics Card AMD Radeon(TM) RX Vega 10 Graphics (2 GB)
+Device ID 068DDC6E-ADEA-4342-993A-16F02EE10042
+Product ID 00331-10000-00001-AA407
+System Type 64-bit operating system, x64-based processor
+Pen and touch No pen or touch input is available for this display|
+|OS|Edition Windows 10 Pro
+Version 22H2
+Installed on ‎12/‎8/‎2021
+OS Build 19045.6466|",jovana.z.batinica,,712020:4543cf60-77f5-47f5-ac9e-d371f846b404,,,,,,,,,,,,,,,,,,,,0|i0007r:,HM Sprint 1,,,,,In Progress,06/Apr/26 10:20 PM
+HM-Bug Report(TC-72-106),HM-16,10398,Task,DONE_MT,HM,HR Management,software,krsticveljko587,712020:42dc36ae-35ac-4cfa-b534-5233e17078d1,,Medium,,tmilostrifunovic,712020:0ecc4c47-8974-4c2a-b502-a789bef84f23,tmilostrifunovic,712020:0ecc4c47-8974-4c2a-b502-a789bef84f23,tmilostrifunovic,712020:0ecc4c47-8974-4c2a-b502-a789bef84f23,12/Apr/26 1:37 PM,12/Apr/26 4:21 PM,,,,0,,,,,,,,,,,tmilostrifunovic,,712020:0ecc4c47-8974-4c2a-b502-a789bef84f23,,,,,,,,,,12/Apr/26 4:21 PM;ug:0cf80a5e-92d0-43ce-a833-3e38222b3a66;BR_HR.xlsx;https://krsticveljko587.atlassian.net/rest/api/3/attachment/content/10259,,,,,,,,,,0|i0008n:,HM Sprint 1,,,,,In Progress,12/Apr/26 1:37 PM
+CLONE - Bug report,HM-17,10399,Bug,To Do,HM,HR Management,software,krsticveljko587,712020:42dc36ae-35ac-4cfa-b534-5233e17078d1,,Medium,,krsticveljko587,712020:42dc36ae-35ac-4cfa-b534-5233e17078d1,tmilostrifunovic,712020:0ecc4c47-8974-4c2a-b502-a789bef84f23,tmilostrifunovic,712020:0ecc4c47-8974-4c2a-b502-a789bef84f23,12/Apr/26 3:02 PM,12/Apr/26 3:03 PM,,,,0,,,,,,,,,"Steps to reproduce
+
+Expected result
+
+Actual result
+
+Description",OS,tmilostrifunovic,,712020:0ecc4c47-8974-4c2a-b502-a789bef84f23,,,,,,,,,,,,,,,,,,,,0|i0008v:,,,,,,To Do,12/Apr/26 3:02 PM
+“HR manager” text field not exist ,HM-18,10400,Bug,To Do,HM,HR Management,software,krsticveljko587,712020:42dc36ae-35ac-4cfa-b534-5233e17078d1,,High,,tmilostrifunovic,712020:0ecc4c47-8974-4c2a-b502-a789bef84f23,tmilostrifunovic,712020:0ecc4c47-8974-4c2a-b502-a789bef84f23,tmilostrifunovic,712020:0ecc4c47-8974-4c2a-b502-a789bef84f23,12/Apr/26 3:13 PM,12/Apr/26 3:21 PM,09/May/26 3:21 PM,,,0,,,,,,,,,"Steps to reproduce 
+
+|Start application|
+|Log in as Administrator|
+|Click on ""Dodaj kandidata"" button option in main menu|
+|Click on ""Dodaj kandidata"" button option in ""Admin-Dodaj kandidata"" window|
+|Click on ""Hr menadzer"" input text field|
+
+Expected result
+
+|Hr menadzer input text field clicked|
+
+Actual result
+
+|There is no ""Hr menadzer"" text input field|
+
+Description
+
+|We don’t have this text field in our application window,should be added (Documentation explained)|",OS,tmilostrifunovic,,712020:0ecc4c47-8974-4c2a-b502-a789bef84f23,,,,,,,,,,12/Apr/26 3:20 PM;ug:0cf80a5e-92d0-43ce-a833-3e38222b3a66;image-20260412-132053.png;https://krsticveljko587.atlassian.net/rest/api/3/attachment/content/10257,12/Apr/26 3:21 PM;ug:0cf80a5e-92d0-43ce-a833-3e38222b3a66;image-20260412-132113.png;https://krsticveljko587.atlassian.net/rest/api/3/attachment/content/10258,,,,,,,,,0|i00093:,,,,,,To Do,12/Apr/26 3:13 PM
+1.4 Dodaj kandidata (Non-functional): “HR manager” text field not exist ,HM-19,10401,Bug,Issues,HM,HR Management,software,krsticveljko587,712020:42dc36ae-35ac-4cfa-b534-5233e17078d1,,High,,tmilostrifunovic,712020:0ecc4c47-8974-4c2a-b502-a789bef84f23,tmilostrifunovic,712020:0ecc4c47-8974-4c2a-b502-a789bef84f23,tmilostrifunovic,712020:0ecc4c47-8974-4c2a-b502-a789bef84f23,12/Apr/26 3:25 PM,12/Apr/26 3:41 PM,,,,0,HR-72,HR-86,,,,,,,"|Steps to reproduce|
+|Start application|
+|Log in as Administrator|
+|Click on ""Dodaj kandidata"" button option in main menu|
+|Click on ""Dodaj kandidata"" button option in ""Admin-Dodaj kandidata"" window|
+|Click on ""Hr menadzer"" input text field|
+
+|Expected result|
+|Hr menadzer input text field clicked|
+|Actual result|
+|There is no ""Hr menadzer"" text input field|
+|Description|
+|We don’t have this text field in our application window,should be added (Documentation explained)|","|Environment |Device name DESKTOP-I2340CE
+Processor Intel(R) Core(TM) i7-7920HQ CPU @ 3.10GHz   3.10 GHz
+Installed RAM 32.0 GB (31.8 GB usable)
+Device ID 0319F384-A714-4BB8-A241-3404E7CA0AA5
+Product ID 00330-50966-67543-AAOEM
+System type 64-bit operating system, x64-based processor
+Pen and touch No pen or touch input is available for this display|
+|OS|Edition Windows 11 Pro
+Version 23H2
+Installed on ‎15-‎Sep-‎25
+OS build 22631.6199
+Experience Windows Feature Experience Pack 1000.22700.1108.0|",tmilostrifunovic,,712020:0ecc4c47-8974-4c2a-b502-a789bef84f23,,,,,,,,,,,,,,,,,,,,0|i0009b:,HM Sprint 1,,,,,In Progress,12/Apr/26 3:25 PM
+"1.4 Dodaj kandidata (Non-functional): Wrong title name for ""Dodaj"" button in ""Unesi kandaidata"" window",HM-20,10402,Bug,Issues,HM,HR Management,software,krsticveljko587,712020:42dc36ae-35ac-4cfa-b534-5233e17078d1,,Medium,,tmilostrifunovic,712020:0ecc4c47-8974-4c2a-b502-a789bef84f23,tmilostrifunovic,712020:0ecc4c47-8974-4c2a-b502-a789bef84f23,tmilostrifunovic,712020:0ecc4c47-8974-4c2a-b502-a789bef84f23,12/Apr/26 3:35 PM,12/Apr/26 3:37 PM,,,,0,HR-73,HR-87,,,,,,,"|Steps to reproduce|
+|Start application|
+|Log in as Administrator|
+|Click on ""Dodaj kandidata"" button option in main menu|
+|Click on ""Dodaj kandidata"" button option in ""Admin-Dodaj kandidata"" window|
+|Click on ""Dodaj"" button option in ""Unesi kandidata"" window|
+
+|Expected result|
+| ""Dodaj"" button option is clickable|
+|Actual result|
+| ""Sacuvaj"" button option is clickable|
+|Description|
+|Wrong name for button instead ""Sacuvaj"" should be named ""Dodaj""|","|Environment |Device name DESKTOP-I2340CE
+Processor Intel(R) Core(TM) i7-7920HQ CPU @ 3.10GHz   3.10 GHz
+Installed RAM 32.0 GB (31.8 GB usable)
+Device ID 0319F384-A714-4BB8-A241-3404E7CA0AA5
+Product ID 00330-50966-67543-AAOEM
+System type 64-bit operating system, x64-based processor
+Pen and touch No pen or touch input is available for this display|
+|OS|Edition Windows 11 Pro
+Version 23H2
+Installed on ‎15-‎Sep-‎25
+OS build 22631.6199
+Experience Windows Feature Experience Pack 1000.22700.1108.0|",tmilostrifunovic,,712020:0ecc4c47-8974-4c2a-b502-a789bef84f23,,,,,,,,,,,,,,,,,,,,0|i0009j:,HM Sprint 1,,,,,In Progress,12/Apr/26 3:35 PM
+1.4 Dodaj kandidata (Non-functional): GUI (status kandidata - page),HM-21,10403,Bug,Issues,HM,HR Management,software,krsticveljko587,712020:42dc36ae-35ac-4cfa-b534-5233e17078d1,,Highest,,tmilostrifunovic,712020:0ecc4c47-8974-4c2a-b502-a789bef84f23,tmilostrifunovic,712020:0ecc4c47-8974-4c2a-b502-a789bef84f23,tmilostrifunovic,712020:0ecc4c47-8974-4c2a-b502-a789bef84f23,12/Apr/26 3:38 PM,12/Apr/26 3:40 PM,,,,0,HR-73a,HR-74,HR-75,HR-76,HR-77,HR-78,,,"|Steps to reproduce|
+|Start application|
+|Log in as Administrator|
+|Click on ""Dodaj kandidata"" button option in main menu|
+|Click on ""Dodaj kandidata"" button option in ""Admin-Dodaj kandidata"" window|
+|Click on ""Dodaj"" button option in ""Unesi kandidata"" window|
+
+|Expected result|
+| ""Dodaj"" button option is clicked and ""Status kandidata"" window is open|
+|Actual result|
+| ""Sacuvaj"" button option is clicked and new window isnt opened, only ""Forma Kandidata"" window stays open (we don’t have window ""Status kandidata"")|
+|Description|
+|We don’t have window ""Status kandidata"" , that window should be created by documentation|","|Environment |Device name DESKTOP-I2340CE
+Processor Intel(R) Core(TM) i7-7920HQ CPU @ 3.10GHz   3.10 GHz
+Installed RAM 32.0 GB (31.8 GB usable)
+Device ID 0319F384-A714-4BB8-A241-3404E7CA0AA5
+Product ID 00330-50966-67543-AAOEM
+System type 64-bit operating system, x64-based processor
+Pen and touch No pen or touch input is available for this display|
+|OS|Edition Windows 11 Pro
+Version 23H2
+Installed on ‎15-‎Sep-‎25
+OS build 22631.6199
+Experience Windows Feature Experience Pack 1000.22700.1108.0|",tmilostrifunovic,,712020:0ecc4c47-8974-4c2a-b502-a789bef84f23,,,,,,,,,,,,,,,,,,,,0|i0009r:,HM Sprint 1,,,,,In Progress,12/Apr/26 3:38 PM
+1.4a Dodaj kandidata (Functional): “admin-dodaj kandidata” should have 2 candidates,HM-22,10404,Bug,Issues,HM,HR Management,software,krsticveljko587,712020:42dc36ae-35ac-4cfa-b534-5233e17078d1,,High,,tmilostrifunovic,712020:0ecc4c47-8974-4c2a-b502-a789bef84f23,tmilostrifunovic,712020:0ecc4c47-8974-4c2a-b502-a789bef84f23,tmilostrifunovic,712020:0ecc4c47-8974-4c2a-b502-a789bef84f23,12/Apr/26 3:43 PM,12/Apr/26 3:44 PM,,,,0,HR-79,,,,,,,,"|Steps to reproduce|
+|Start application|
+|Log in as Administrator|
+|Click on ""Dodaj kandidata"" button option in main menu|
+
+|Expected result|
+|""Admin-Dodaj Kandidata"" window is open(two candidates listed)|
+|Actual result|
+|"" Kandidatati"" window is open(one candidate listed)|
+|Description|
+|We don’t have two candidates listed , by documentation we have two candidates instead we have only one|","|Environment |Device name DESKTOP-I2340CE
+Processor Intel(R) Core(TM) i7-7920HQ CPU @ 3.10GHz   3.10 GHz
+Installed RAM 32.0 GB (31.8 GB usable)
+Device ID 0319F384-A714-4BB8-A241-3404E7CA0AA5
+Product ID 00330-50966-67543-AAOEM
+System type 64-bit operating system, x64-based processor
+Pen and touch No pen or touch input is available for this display|
+|OS|Edition Windows 11 Pro
+Version 23H2
+Installed on ‎15-‎Sep-‎25
+OS build 22631.6199
+Experience Windows Feature Experience Pack 1000.22700.1108.0|",tmilostrifunovic,,712020:0ecc4c47-8974-4c2a-b502-a789bef84f23,,,,,,,,,,,,,,,,,,,,0|i0009z:,HM Sprint 1,,,,,In Progress,12/Apr/26 3:43 PM
+1.4a Dodaj kandidata (Functional):  “unesi kandidata” page leave all fields empty and click on “dodaj” button,HM-23,10405,Bug,Issues,HM,HR Management,software,krsticveljko587,712020:42dc36ae-35ac-4cfa-b534-5233e17078d1,,Highest,,tmilostrifunovic,712020:0ecc4c47-8974-4c2a-b502-a789bef84f23,tmilostrifunovic,712020:0ecc4c47-8974-4c2a-b502-a789bef84f23,tmilostrifunovic,712020:0ecc4c47-8974-4c2a-b502-a789bef84f23,12/Apr/26 3:46 PM,12/Apr/26 3:48 PM,,,,0,HR-80,,,,,,,,"|Steps to reproduce|
+|Start application|
+|Log in as Administrator|
+|Click on ""Dodaj kandidata"" button option in main menu|
+|Click on ""Dodaj kandidata"" button option in ""Admin-Dodaj kandidata"" window|
+|All fields leave empty|
+|Click on ""Dodaj"" button in ''Unesi kandidata"" window|
+
+|Expected result|
+| ""Dodaj"" button in ''Unesi kandidata"" window clicked (proper message displayed)|
+|Actual result|
+| ""Sacuvaj"" button in ''Forma kandidata"" window clicked(window closes)|
+|Description|
+|Beside wrong titles and lack of text fields also there is no proper message , and window should not be closed |","|Environment |Device name DESKTOP-I2340CE
+Processor Intel(R) Core(TM) i7-7920HQ CPU @ 3.10GHz   3.10 GHz
+Installed RAM 32.0 GB (31.8 GB usable)
+Device ID 0319F384-A714-4BB8-A241-3404E7CA0AA5
+Product ID 00330-50966-67543-AAOEM
+System type 64-bit operating system, x64-based processor
+Pen and touch No pen or touch input is available for this display|
+|OS|Edition Windows 11 Pro
+Version 23H2
+Installed on ‎15-‎Sep-‎25
+OS build 22631.6199
+Experience Windows Feature Experience Pack 1000.22700.1108.0|",tmilostrifunovic,,712020:0ecc4c47-8974-4c2a-b502-a789bef84f23,,,,,,,,,,,,,,,,,,,,0|i000a7:,HM Sprint 1,,,,,In Progress,12/Apr/26 3:46 PM
+"1.4a Dodaj kandidata (Functional): Insert “Aleksandar1!” in ""Ime"" text field , other fields valid and click ""Dodaj"" button",HM-24,10406,Bug,Issues,HM,HR Management,software,krsticveljko587,712020:42dc36ae-35ac-4cfa-b534-5233e17078d1,,Highest,,tmilostrifunovic,712020:0ecc4c47-8974-4c2a-b502-a789bef84f23,tmilostrifunovic,712020:0ecc4c47-8974-4c2a-b502-a789bef84f23,tmilostrifunovic,712020:0ecc4c47-8974-4c2a-b502-a789bef84f23,12/Apr/26 3:49 PM,12/Apr/26 3:52 PM,,,,0,HR-81,,,,,,,,"|Steps to reproduce|
+|Start application|
+|Log in as Administrator|
+|Click on ""Dodaj kandidata"" button option in main menu|
+|Click on ""Dodaj kandidata"" button option in ""Admin-Dodaj kandidata"" window|
+|Into ""Ime"" filed insert ""Aleksandar1!""|
+|Other fields inserted valid credentials|
+|Click on ""Dodaj"" button in ''Unesi kandidata"" window|
+
+|Expected result|
+| ""Dodaj"" button in ''Unesi kandidata"" window clicked (proper message displayed)|
+|Actual result|
+| ""Sacuvaj"" button in ''Forma kandidata"" window clicked(window closes), new candidate added|
+|Description|
+|This candidate canot be added , it is not in base and couldn’t insert nothing beside letters in ""Ime"" text field|","|Environment |Device name DESKTOP-I2340CE
+Processor Intel(R) Core(TM) i7-7920HQ CPU @ 3.10GHz   3.10 GHz
+Installed RAM 32.0 GB (31.8 GB usable)
+Device ID 0319F384-A714-4BB8-A241-3404E7CA0AA5
+Product ID 00330-50966-67543-AAOEM
+System type 64-bit operating system, x64-based processor
+Pen and touch No pen or touch input is available for this display|
+|OS|Edition Windows 11 Pro
+Version 23H2
+Installed on ‎15-‎Sep-‎25
+OS build 22631.6199
+Experience Windows Feature Experience Pack 1000.22700.1108.0|",tmilostrifunovic,,712020:0ecc4c47-8974-4c2a-b502-a789bef84f23,,,,,,,,,,,,,,,,,,,,0|i000af:,HM Sprint 1,,,,,In Progress,12/Apr/26 3:49 PM
+"1.4a Dodaj kandidata (Functional): Insert “Aleksandar1!” in ""Prezime"" text field , other fields valid and click ""Dodaj"" button",HM-25,10407,Bug,Issues,HM,HR Management,software,krsticveljko587,712020:42dc36ae-35ac-4cfa-b534-5233e17078d1,,Highest,,tmilostrifunovic,712020:0ecc4c47-8974-4c2a-b502-a789bef84f23,tmilostrifunovic,712020:0ecc4c47-8974-4c2a-b502-a789bef84f23,tmilostrifunovic,712020:0ecc4c47-8974-4c2a-b502-a789bef84f23,12/Apr/26 3:53 PM,12/Apr/26 3:53 PM,,,,0,HR-82,,,,,,,,"|Steps to reproduce|
+|Start application|
+|Log in as Administrator|
+|Click on ""Dodaj kandidata"" button option in main menu|
+|Click on ""Dodaj kandidata"" button option in ""Admin-Dodaj kandidata"" window|
+|Into ""Prezime"" filed insert ""Aleksandrov1!""|
+|Other fields inserted valid credentials|
+|Click on ""Dodaj"" button in ''Unesi kandidata"" window|
+
+|Expected result|
+| ""Dodaj"" button in ''Unesi kandidata"" window clicked (proper message displayed)|
+|Actual result|
+| ""Sacuvaj"" button in ''Forma kandidata"" window clicked(window closes), new candidate added|
+|Description|
+|This candidate canot be added , it is not in base and couldn’t insert nothing beside letters in ""Prezime"" text field|","|Environment |Device name DESKTOP-I2340CE
+Processor Intel(R) Core(TM) i7-7920HQ CPU @ 3.10GHz   3.10 GHz
+Installed RAM 32.0 GB (31.8 GB usable)
+Device ID 0319F384-A714-4BB8-A241-3404E7CA0AA5
+Product ID 00330-50966-67543-AAOEM
+System type 64-bit operating system, x64-based processor
+Pen and touch No pen or touch input is available for this display|
+|OS|Edition Windows 11 Pro
+Version 23H2
+Installed on ‎15-‎Sep-‎25
+OS build 22631.6199
+Experience Windows Feature Experience Pack 1000.22700.1108.0|",tmilostrifunovic,,712020:0ecc4c47-8974-4c2a-b502-a789bef84f23,,,,,,,,,,,,,,,,,,,,0|i000an:,HM Sprint 1,,,,,In Progress,12/Apr/26 3:53 PM
+1.4a Dodaj kandidata (Functional):  Check if “odeljenje” dropdown menu contains all “otvorene pozicije” from “objavi posao” page,HM-26,10408,Bug,Issues,HM,HR Management,software,krsticveljko587,712020:42dc36ae-35ac-4cfa-b534-5233e17078d1,,Medium,,tmilostrifunovic,712020:0ecc4c47-8974-4c2a-b502-a789bef84f23,tmilostrifunovic,712020:0ecc4c47-8974-4c2a-b502-a789bef84f23,tmilostrifunovic,712020:0ecc4c47-8974-4c2a-b502-a789bef84f23,12/Apr/26 3:54 PM,12/Apr/26 3:55 PM,,,,0,HR-83,,,,,,,,"|Steps to reproduce|
+|Start application|
+|Log in as Administrator|
+|Click on ""Dodaj kandidata"" button option in main menu|
+|Click on ""Dodaj kandidata"" button option in ""Admin-Dodaj kandidata"" window|
+|Click on ""Odeljenje"" drop down meny|
+
+|Expected result|
+|""Odeljenje"" drop down meny clicked and all open positions from ""Objavi posao"" are shown|
+|Actual result|
+|""Pozicija"" drop down meny clicked and all open positions from ""Objavi posao"" are shown|
+|Description|
+|This dropdown meny have wrong name it should be ""Odeljenje"" instead ""Pozicija""|","|Environment |Device name DESKTOP-I2340CE
+Processor Intel(R) Core(TM) i7-7920HQ CPU @ 3.10GHz   3.10 GHz
+Installed RAM 32.0 GB (31.8 GB usable)
+Device ID 0319F384-A714-4BB8-A241-3404E7CA0AA5
+Product ID 00330-50966-67543-AAOEM
+System type 64-bit operating system, x64-based processor
+Pen and touch No pen or touch input is available for this display|
+|OS|Edition Windows 11 Pro
+Version 23H2
+Installed on ‎15-‎Sep-‎25
+OS build 22631.6199
+Experience Windows Feature Experience Pack 1000.22700.1108.0|",tmilostrifunovic,,712020:0ecc4c47-8974-4c2a-b502-a789bef84f23,,,,,,,,,,,,,,,,,,,,0|i000av:,HM Sprint 1,,,,,In Progress,12/Apr/26 3:54 PM
+"1.4a Dodaj kandidata (Functional): Insert into “Email” text field “testuser#test.com”, with the rest of the information valid and click on “dodaj” button",HM-27,10409,Bug,Issues,HM,HR Management,software,krsticveljko587,712020:42dc36ae-35ac-4cfa-b534-5233e17078d1,,High,,tmilostrifunovic,712020:0ecc4c47-8974-4c2a-b502-a789bef84f23,tmilostrifunovic,712020:0ecc4c47-8974-4c2a-b502-a789bef84f23,tmilostrifunovic,712020:0ecc4c47-8974-4c2a-b502-a789bef84f23,12/Apr/26 3:56 PM,12/Apr/26 3:57 PM,,,,0,HR-84,,,,,,,,"|Steps to reproduce|
+|Start application|
+|Log in as Administrator|
+|Click on ""Dodaj kandidata"" button option in main menu|
+|Click on ""Dodaj kandidata"" button option in ""Admin-Dodaj kandidata"" window|
+|Insert into “Email” text field “testuser#[test.com|http://test.com]”|
+|Other fields inserted valid credentials|
+|Click on ""Dodaj"" button in ''Unesi kandidata"" window|
+
+|Expected result|
+| ""Dodaj"" button in ''Unesi kandidata"" window clicked (proper message displayed)|
+|Actual result|
+| ""Sacuvaj"" button in ''Forma kandidata"" window clicked(window closes), new candidate added|
+|Description|
+|By documentation email adress should have ""@"" without this sign new candidate cant be added|","|Environment |Device name DESKTOP-I2340CE
+Processor Intel(R) Core(TM) i7-7920HQ CPU @ 3.10GHz   3.10 GHz
+Installed RAM 32.0 GB (31.8 GB usable)
+Device ID 0319F384-A714-4BB8-A241-3404E7CA0AA5
+Product ID 00330-50966-67543-AAOEM
+System type 64-bit operating system, x64-based processor
+Pen and touch No pen or touch input is available for this display|
+|OS|Edition Windows 11 Pro
+Version 23H2
+Installed on ‎15-‎Sep-‎25
+OS build 22631.6199
+Experience Windows Feature Experience Pack 1000.22700.1108.0|",tmilostrifunovic,,712020:0ecc4c47-8974-4c2a-b502-a789bef84f23,,,,,,,,,,,,,,,,,,,,0|i000b3:,HM Sprint 1,,,,,In Progress,12/Apr/26 3:56 PM
+"1.4a Dodaj kandidata (Functional): Insert into “Broj telefona” text field “12abc”, with the rest of the information valid and click on “dodaj” button",HM-28,10410,Bug,Issues,HM,HR Management,software,krsticveljko587,712020:42dc36ae-35ac-4cfa-b534-5233e17078d1,,High,,tmilostrifunovic,712020:0ecc4c47-8974-4c2a-b502-a789bef84f23,tmilostrifunovic,712020:0ecc4c47-8974-4c2a-b502-a789bef84f23,tmilostrifunovic,712020:0ecc4c47-8974-4c2a-b502-a789bef84f23,12/Apr/26 3:58 PM,12/Apr/26 3:58 PM,,,,0,HR-85,,,,,,,,"|Steps to reproduce|
+|Start application|
+|Log in as Administrator|
+|Click on ""Dodaj kandidata"" button option in main menu|
+|Click on ""Dodaj kandidata"" button option in ""Admin-Dodaj kandidata"" window|
+|Insert into “broj telefona""text field ""12abc""|
+|Other fields inserted valid credentials|
+|Click on ""Dodaj"" button in ''Unesi kandidata"" window|
+
+|Expected result|
+| ""Dodaj"" button in ''Unesi kandidata"" window clicked (proper message displayed)|
+|Actual result|
+| ""Sacuvaj"" button in ''Forma kandidata"" window clicked(window closes), new candidate added|
+|Description|
+|By documentation ""broj telefona"" should have only whole numbers,  new candidate cant be added|","|Environment |Device name DESKTOP-I2340CE
+Processor Intel(R) Core(TM) i7-7920HQ CPU @ 3.10GHz   3.10 GHz
+Installed RAM 32.0 GB (31.8 GB usable)
+Device ID 0319F384-A714-4BB8-A241-3404E7CA0AA5
+Product ID 00330-50966-67543-AAOEM
+System type 64-bit operating system, x64-based processor
+Pen and touch No pen or touch input is available for this display|
+|OS|Edition Windows 11 Pro
+Version 23H2
+Installed on ‎15-‎Sep-‎25
+OS build 22631.6199
+Experience Windows Feature Experience Pack 1000.22700.1108.0|",tmilostrifunovic,,712020:0ecc4c47-8974-4c2a-b502-a789bef84f23,,,,,,,,,,,,,,,,,,,,0|i000bb:,HM Sprint 1,,,,,In Progress,12/Apr/26 3:58 PM
+1.4a Dodaj kandidata (Functional): Check if dropdown menu “status prijave” contains all 3 statuses from the documentation,HM-29,10411,Bug,Issues,HM,HR Management,software,krsticveljko587,712020:42dc36ae-35ac-4cfa-b534-5233e17078d1,,Highest,,tmilostrifunovic,712020:0ecc4c47-8974-4c2a-b502-a789bef84f23,tmilostrifunovic,712020:0ecc4c47-8974-4c2a-b502-a789bef84f23,tmilostrifunovic,712020:0ecc4c47-8974-4c2a-b502-a789bef84f23,12/Apr/26 3:59 PM,12/Apr/26 4:00 PM,,,,0,HR-88,HR-89,,,,,,,"|Steps to reproduce|
+|Start application|
+|Log in as Administrator|
+|Click on ""Dodaj kandidata"" button option in main menu|
+|Click on ""Dodaj kandidata"" button option in ""Admin-Dodaj kandidata"" window|
+|All fields inserted valid credentials|
+|Click on ""Dodaj"" button in ''Unesi kandidata"" window|
+
+|Expected result|
+| ""Dodaj"" button in ''Unesi kandidata"" window clicked (""Status kandidata"" window opens)|
+|Actual result|
+| ""Sacuvaj"" button in ''Forma kandidata"" window clicked(window closes), new candidate added, (we don’t have ""Status kandidata "" window where should be drop down menu ""status prijave"" with 3 diferent options)|
+|Description|
+|Missing ""Status kandidata "" window where should be drop down menu ""status prijave"" with 3 diferent options)|","|Environment |Device name DESKTOP-I2340CE
+Processor Intel(R) Core(TM) i7-7920HQ CPU @ 3.10GHz   3.10 GHz
+Installed RAM 32.0 GB (31.8 GB usable)
+Device ID 0319F384-A714-4BB8-A241-3404E7CA0AA5
+Product ID 00330-50966-67543-AAOEM
+System type 64-bit operating system, x64-based processor
+Pen and touch No pen or touch input is available for this display|
+|OS|Edition Windows 11 Pro
+Version 23H2
+Installed on ‎15-‎Sep-‎25
+OS build 22631.6199
+Experience Windows Feature Experience Pack 1000.22700.1108.0|",tmilostrifunovic,,712020:0ecc4c47-8974-4c2a-b502-a789bef84f23,,,,,,,,,,,,,,,,,,,,0|i000bj:,HM Sprint 1,,,,,In Progress,12/Apr/26 3:59 PM
+1.5 Dodaj zaposlenog (Non-functional): GUI-Admin-Dodaj zaposlenog,HM-30,10412,Bug,Issues,HM,HR Management,software,krsticveljko587,712020:42dc36ae-35ac-4cfa-b534-5233e17078d1,,Highest,,tmilostrifunovic,712020:0ecc4c47-8974-4c2a-b502-a789bef84f23,tmilostrifunovic,712020:0ecc4c47-8974-4c2a-b502-a789bef84f23,tmilostrifunovic,712020:0ecc4c47-8974-4c2a-b502-a789bef84f23,12/Apr/26 4:01 PM,12/Apr/26 4:02 PM,,,,0,HR-90,HR-94,,,,,,,"|Steps to reproduce|
+|Start application|
+|Log in as Administrator|
+|Open ""Admin-Dodaj zaposlenog"" page|
+|Check for any design errors|
+|Check for any text errors|
+|Check for any spelling errors|
+
+|Expected result|
+|There is no any design, text and spelling errors|
+|Actual result|
+|This window should have only three labels(Ime, Prezome,Odeljenje) and in this case we have three more(ID,Odeljenje,Odmor)   |
+|1.""Admin-Dodaj Zaposlenog"" window have wrong title ""Zaposleni""  2.Button ""Dodaj zaposlenog"" have wrong title ""+Novi radnik""|
+|Description|
+|We have extra labels, and wrong titles|","|Environment |Device name DESKTOP-I2340CE
+Processor Intel(R) Core(TM) i7-7920HQ CPU @ 3.10GHz   3.10 GHz
+Installed RAM 32.0 GB (31.8 GB usable)
+Device ID 0319F384-A714-4BB8-A241-3404E7CA0AA5
+Product ID 00330-50966-67543-AAOEM
+System type 64-bit operating system, x64-based processor
+Pen and touch No pen or touch input is available for this display|
+|OS|Edition Windows 11 Pro
+Version 23H2
+Installed on ‎15-‎Sep-‎25
+OS build 22631.6199
+Experience Windows Feature Experience Pack 1000.22700.1108.0|",tmilostrifunovic,,712020:0ecc4c47-8974-4c2a-b502-a789bef84f23,,,,,,,,,,,,,,,,,,,,0|i000br:,HM Sprint 1,,,,,In Progress,12/Apr/26 4:01 PM
+1.5 Dodaj zaposlenog (Non-functional): GUI (kreiraj zaposlenog - page),HM-31,10413,Bug,Issues,HM,HR Management,software,krsticveljko587,712020:42dc36ae-35ac-4cfa-b534-5233e17078d1,,Highest,,tmilostrifunovic,712020:0ecc4c47-8974-4c2a-b502-a789bef84f23,tmilostrifunovic,712020:0ecc4c47-8974-4c2a-b502-a789bef84f23,tmilostrifunovic,712020:0ecc4c47-8974-4c2a-b502-a789bef84f23,12/Apr/26 4:02 PM,12/Apr/26 4:03 PM,,,,0,HR-95,,,,,,,,"|Steps to reproduce|
+|Start application|
+|Log in as Administrator|
+|Open ""Admin-Dodaj zaposlenog"" page and click ""Dodaj zaposlenog""|
+|Check for any design errors|
+|Check for any text errors|
+|Check for any spelling errors|
+
+|Expected result|
+|There is no any design, text and spelling errors|
+|Actual result|
+|We have only drop down meny with candidate and open positions, we don’t have labels(Ime,Prezime) and input fields for ""Ime"", ""Prezime"", ""dani odmora"" and ""Datum zaposlenja""|
+|Window ""Kreiraj zaposlenog"" have wrong title ""HR Dashbord"", button ""Kreiraj zaposlenog"" also have wrong title ""Zaposli""|
+|Description|
+|We have extra labels, and wrong titles|","|Environment |Device name DESKTOP-I2340CE
+Processor Intel(R) Core(TM) i7-7920HQ CPU @ 3.10GHz   3.10 GHz
+Installed RAM 32.0 GB (31.8 GB usable)
+Device ID 0319F384-A714-4BB8-A241-3404E7CA0AA5
+Product ID 00330-50966-67543-AAOEM
+System type 64-bit operating system, x64-based processor
+Pen and touch No pen or touch input is available for this display|
+|OS|Edition Windows 11 Pro
+Version 23H2
+Installed on ‎15-‎Sep-‎25
+OS build 22631.6199
+Experience Windows Feature Experience Pack 1000.22700.1108.0|",tmilostrifunovic,,712020:0ecc4c47-8974-4c2a-b502-a789bef84f23,,,,,,,,,,,,,,,,,,,,0|i000bz:,HM Sprint 1,,,,,In Progress,12/Apr/26 4:02 PM
+"1.5 Dodaj zaposlenog (Non-functional): Insert ˝abc123!""#˝ in ""Ime"" text field (Kreiraj zaposlenog page)",HM-32,10414,Bug,Issues,HM,HR Management,software,krsticveljko587,712020:42dc36ae-35ac-4cfa-b534-5233e17078d1,,High,,tmilostrifunovic,712020:0ecc4c47-8974-4c2a-b502-a789bef84f23,tmilostrifunovic,712020:0ecc4c47-8974-4c2a-b502-a789bef84f23,tmilostrifunovic,712020:0ecc4c47-8974-4c2a-b502-a789bef84f23,12/Apr/26 4:04 PM,12/Apr/26 4:05 PM,,,,0,HR-99,,,,,,,,"|Steps to reproduce|
+|Start application|
+|Log in as Administrator|
+|Open ""Admin-Dodaj zaposlenog"" page and click ""Dodaj zaposlenog""|
+|insert ˝abc123!""#˝ in ""Ime"" text field|
+
+|Expected result|
+|˝abc123!""#˝ in ""Ime"" text field inserted|
+|Actual result|
+|We don’t have ""Ime"" text field|
+|Description|
+|we have only drop down meny with candidate , without name for that drop-down meny|","|Environment |Device name DESKTOP-I2340CE
+Processor Intel(R) Core(TM) i7-7920HQ CPU @ 3.10GHz   3.10 GHz
+Installed RAM 32.0 GB (31.8 GB usable)
+Device ID 0319F384-A714-4BB8-A241-3404E7CA0AA5
+Product ID 00330-50966-67543-AAOEM
+System type 64-bit operating system, x64-based processor
+Pen and touch No pen or touch input is available for this display|
+|OS|Edition Windows 11 Pro
+Version 23H2
+Installed on ‎15-‎Sep-‎25
+OS build 22631.6199
+Experience Windows Feature Experience Pack 1000.22700.1108.0|",tmilostrifunovic,,712020:0ecc4c47-8974-4c2a-b502-a789bef84f23,,,,,,,,,,,,,,,,,,,,0|i000c7:,HM Sprint 1,,,,,In Progress,12/Apr/26 4:04 PM
+"1.5 Dodaj zaposlenog (Non-functional): Insert ˝abc123!""#˝ in ""Prezime"" text field (Kreiraj zaposlenog page)",HM-33,10415,Bug,Issues,HM,HR Management,software,krsticveljko587,712020:42dc36ae-35ac-4cfa-b534-5233e17078d1,,High,,tmilostrifunovic,712020:0ecc4c47-8974-4c2a-b502-a789bef84f23,tmilostrifunovic,712020:0ecc4c47-8974-4c2a-b502-a789bef84f23,tmilostrifunovic,712020:0ecc4c47-8974-4c2a-b502-a789bef84f23,12/Apr/26 4:06 PM,12/Apr/26 4:07 PM,,,,0,HR-100,,,,,,,,"|Steps to reproduce|
+|Start application|
+|Log in as Administrator|
+|Open ""Admin-Dodaj zaposlenog"" page and click ""Dodaj zaposlenog""|
+|insert ˝abc123!""#˝ in ""Prezime"" text field|
+
+|Expected result|
+|˝abc123!""#˝ in ""Prezime"" text field inserted|
+|Actual result|
+|We don’t have ""Prezime"" text field |
+|Description|
+|we have only drop down meny with candidate , without name for that drop-down meny|","|Environment |Device name DESKTOP-I2340CE
+Processor Intel(R) Core(TM) i7-7920HQ CPU @ 3.10GHz   3.10 GHz
+Installed RAM 32.0 GB (31.8 GB usable)
+Device ID 0319F384-A714-4BB8-A241-3404E7CA0AA5
+Product ID 00330-50966-67543-AAOEM
+System type 64-bit operating system, x64-based processor
+Pen and touch No pen or touch input is available for this display|
+|OS|Edition Windows 11 Pro
+Version 23H2
+Installed on ‎15-‎Sep-‎25
+OS build 22631.6199
+Experience Windows Feature Experience Pack 1000.22700.1108.0|",tmilostrifunovic,,712020:0ecc4c47-8974-4c2a-b502-a789bef84f23,,,,,,,,,,,,,,,,,,,,0|i000cf:,HM Sprint 1,,,,,In Progress,12/Apr/26 4:06 PM
+"1.5 Dodaj zaposlenog (Non-functional): ˝abc123!""#˝ can be inserted and deleted in the “Dani odmora” text field",HM-34,10416,Bug,Issues,HM,HR Management,software,krsticveljko587,712020:42dc36ae-35ac-4cfa-b534-5233e17078d1,,High,,tmilostrifunovic,712020:0ecc4c47-8974-4c2a-b502-a789bef84f23,tmilostrifunovic,712020:0ecc4c47-8974-4c2a-b502-a789bef84f23,tmilostrifunovic,712020:0ecc4c47-8974-4c2a-b502-a789bef84f23,12/Apr/26 4:07 PM,12/Apr/26 4:08 PM,,,,0,HR-102,,,,,,,,"|Steps to reproduce|
+|Start application|
+|Log in as Administrator|
+|Open ""Admin-Dodaj zaposlenog"" page and click ""Dodaj zaposlenog""|
+|Insert ˝abc123!""#˝ and deleted in the “Dani odmora” text field|
+
+|Expected result|
+| ˝abc123!""#˝ inserted and deleted in the “Dani odmora” text field|
+|Actual result|
+|There is no ""Dani odmora"" text field in ""Kreiraj zaposlenog"" page!|
+|Description|
+|We don’t have this text field|","|Environment |Device name DESKTOP-I2340CE
+Processor Intel(R) Core(TM) i7-7920HQ CPU @ 3.10GHz   3.10 GHz
+Installed RAM 32.0 GB (31.8 GB usable)
+Device ID 0319F384-A714-4BB8-A241-3404E7CA0AA5
+Product ID 00330-50966-67543-AAOEM
+System type 64-bit operating system, x64-based processor
+Pen and touch No pen or touch input is available for this display|
+|OS|Edition Windows 11 Pro
+Version 23H2
+Installed on ‎15-‎Sep-‎25
+OS build 22631.6199
+Experience Windows Feature Experience Pack 1000.22700.1108.0|",tmilostrifunovic,,712020:0ecc4c47-8974-4c2a-b502-a789bef84f23,,,,,,,,,,,,,,,,,,,,0|i000cn:,HM Sprint 1,,,,,In Progress,12/Apr/26 4:07 PM
+"1.5 Dodaj zaposlenog (Non-functional): ˝abc123!""#˝ can be inserted and deleted in the “Datum zaposlenja” text field",HM-35,10417,Bug,Issues,HM,HR Management,software,krsticveljko587,712020:42dc36ae-35ac-4cfa-b534-5233e17078d1,,High,,tmilostrifunovic,712020:0ecc4c47-8974-4c2a-b502-a789bef84f23,tmilostrifunovic,712020:0ecc4c47-8974-4c2a-b502-a789bef84f23,tmilostrifunovic,712020:0ecc4c47-8974-4c2a-b502-a789bef84f23,12/Apr/26 4:09 PM,12/Apr/26 4:09 PM,,,,0,HR-103,,,,,,,,"|Steps to reproduce|
+|Start application|
+|Log in as Administrator|
+|Open ""Admin-Dodaj zaposlenog"" page and click ""Dodaj zaposlenog""|
+|Insert ˝abc123!""#˝ and deleted in the “Datum zaposlenja” text field|
+
+|Expected result|
+| ˝abc123!""#˝ inserted and deleted in the “Datum zaposlenja” text field|
+|Actual result|
+|There is no ""Datum zaposlenja"" text field in ""Kreiraj zaposlenog"" page!|
+|Description|
+|We don’t have this text field|","|Environment |Device name DESKTOP-I2340CE
+Processor Intel(R) Core(TM) i7-7920HQ CPU @ 3.10GHz   3.10 GHz
+Installed RAM 32.0 GB (31.8 GB usable)
+Device ID 0319F384-A714-4BB8-A241-3404E7CA0AA5
+Product ID 00330-50966-67543-AAOEM
+System type 64-bit operating system, x64-based processor
+Pen and touch No pen or touch input is available for this display|
+|OS|Edition Windows 11 Pro
+Version 23H2
+Installed on ‎15-‎Sep-‎25
+OS build 22631.6199
+Experience Windows Feature Experience Pack 1000.22700.1108.0|",tmilostrifunovic,,712020:0ecc4c47-8974-4c2a-b502-a789bef84f23,,,,,,,,,,,,,,,,,,,,0|i000cv:,HM Sprint 1,,,,,In Progress,12/Apr/26 4:09 PM
+1.5a Dodaj zaposlenog (Functional): Check if there are 12 employees listed when first opening “admin-dodaj zaposlenog” page,HM-36,10418,Bug,Issues,HM,HR Management,software,krsticveljko587,712020:42dc36ae-35ac-4cfa-b534-5233e17078d1,,High,,tmilostrifunovic,712020:0ecc4c47-8974-4c2a-b502-a789bef84f23,tmilostrifunovic,712020:0ecc4c47-8974-4c2a-b502-a789bef84f23,tmilostrifunovic,712020:0ecc4c47-8974-4c2a-b502-a789bef84f23,12/Apr/26 4:10 PM,12/Apr/26 4:11 PM,,,,0,HR-105,,,,,,,,"|Steps to reproduce|
+|Start application|
+|Log in as Administrator|
+|Click on “admin-dodaj zaposlenog” in main meny|
+
+|Expected result|
+|“admin-dodaj zaposlenog” page is open and 12 employees is shown|
+|Actual result|
+|“admin-dodaj zaposlenog” page is open and only one employee is shown|
+|Description|
+|By documentation we should have 12 employees shown|","|Environment |Device name DESKTOP-I2340CE
+Processor Intel(R) Core(TM) i7-7920HQ CPU @ 3.10GHz   3.10 GHz
+Installed RAM 32.0 GB (31.8 GB usable)
+Device ID 0319F384-A714-4BB8-A241-3404E7CA0AA5
+Product ID 00330-50966-67543-AAOEM
+System type 64-bit operating system, x64-based processor
+Pen and touch No pen or touch input is available for this display|
+|OS|Edition Windows 11 Pro
+Version 23H2
+Installed on ‎15-‎Sep-‎25
+OS build 22631.6199
+Experience Windows Feature Experience Pack 1000.22700.1108.0|",tmilostrifunovic,,712020:0ecc4c47-8974-4c2a-b502-a789bef84f23,,,,,,,,,,,,,,,,,,,,0|i000d3:,HM Sprint 1,,,,,In Progress,12/Apr/26 4:10 PM
+1.5a Dodaj zaposlenog (Functional): In “kreiraj zaposlenog” page leave all fields empty and click on “kreiraj zaposlenog” button,HM-37,10419,Bug,Issues,HM,HR Management,software,krsticveljko587,712020:42dc36ae-35ac-4cfa-b534-5233e17078d1,,High,,tmilostrifunovic,712020:0ecc4c47-8974-4c2a-b502-a789bef84f23,tmilostrifunovic,712020:0ecc4c47-8974-4c2a-b502-a789bef84f23,tmilostrifunovic,712020:0ecc4c47-8974-4c2a-b502-a789bef84f23,12/Apr/26 4:11 PM,12/Apr/26 4:17 PM,,,,0,HR-106,,,,,,,,"|Steps to reproduce|
+|Start application|
+|Log in as Administrator|
+|Open ""Admin-Dodaj zaposlenog"" page and click ""Dodaj zaposlenog""|
+|Leave all field empty and click on ""Kreiraj zaposlenog"" button|
+
+|Expected result|
+|all fields empty and  ""Kreiraj zaposlenog"" button clicked, proper message displayed|
+|Actual result|
+|We have only two dropdown menys leaved empty and clicked on ""Zaposli"" button, nothing happens|
+|Description|
+|We should have proper message displayed|","|Environment |Device name DESKTOP-I2340CE
+Processor Intel(R) Core(TM) i7-7920HQ CPU @ 3.10GHz   3.10 GHz
+Installed RAM 32.0 GB (31.8 GB usable)
+Device ID 0319F384-A714-4BB8-A241-3404E7CA0AA5
+Product ID 00330-50966-67543-AAOEM
+System type 64-bit operating system, x64-based processor
+Pen and touch No pen or touch input is available for this display|
+|OS|Edition Windows 11 Pro
+Version 23H2
+Installed on ‎15-‎Sep-‎25
+OS build 22631.6199
+Experience Windows Feature Experience Pack 1000.22700.1108.0|",tmilostrifunovic,,712020:0ecc4c47-8974-4c2a-b502-a789bef84f23,,,,,,,,,,,,,,,,,,,,0|i000db:,HM Sprint 1,,,,,In Progress,12/Apr/26 4:11 PM
+1.5a Dodaj zaposlenog (Functional): In “kreiraj zaposlenog” page leave all fields empty and click on “kreiraj zaposlenog” button,HM-38,10420,Bug,Issues,HM,HR Management,software,krsticveljko587,712020:42dc36ae-35ac-4cfa-b534-5233e17078d1,,High,,tmilostrifunovic,712020:0ecc4c47-8974-4c2a-b502-a789bef84f23,tmilostrifunovic,712020:0ecc4c47-8974-4c2a-b502-a789bef84f23,tmilostrifunovic,712020:0ecc4c47-8974-4c2a-b502-a789bef84f23,12/Apr/26 4:14 PM,12/Apr/26 4:15 PM,,,,0,HR-106,,,,,,,,"|Steps to reproduce|
+|Start application|
+|Log in as Administrator|
+|Open ""Admin-Dodaj zaposlenog"" page and click ""Dodaj zaposlenog""|
+|Leave all field empty and click on ""Kreiraj zaposlenog"" button|
+
+|Expected result|
+|all fields empty and  ""Kreiraj zaposlenog"" button clicked, proper message displayed|
+|Actual result|
+|We have only two dropdown menys leaved empty and clicked on ""Zaposli"" button, nothing happens|
+|Description|
+|We should have proper message displayed|","|Environment |Device name DESKTOP-I2340CE
+Processor Intel(R) Core(TM) i7-7920HQ CPU @ 3.10GHz   3.10 GHz
+Installed RAM 32.0 GB (31.8 GB usable)
+Device ID 0319F384-A714-4BB8-A241-3404E7CA0AA5
+Product ID 00330-50966-67543-AAOEM
+System type 64-bit operating system, x64-based processor
+Pen and touch No pen or touch input is available for this display|
+|OS|Edition Windows 11 Pro
+Version 23H2
+Installed on ‎15-‎Sep-‎25
+OS build 22631.6199
+Experience Windows Feature Experience Pack 1000.22700.1108.0|",tmilostrifunovic,,712020:0ecc4c47-8974-4c2a-b502-a789bef84f23,,,,,,,,,,,,,,,,,,,,0|i000dj:,HM Sprint 1,,,,,In Progress,12/Apr/26 4:14 PM
